@@ -1,0 +1,24 @@
+{
+  "id": "diagonal-hardinian-arrays-for-every-fixed-defect",
+  "title": "Diagonal growth of square Hardinian arrays for every fixed defect",
+  "statement": "For integers $r\\geq0$ and $n\\geq r+1$, let $H_r(n,n)$ count arrays of nonnegative integers on $\\{0,\\ldots,n-1\\}^2$. The top-left entry is zero, the bottom-right entry is $n-1-r$, and the entry at $(i,j)$ differs from $\\max(i,j)$ by at most $r$. Each single step right, down or diagonally down and right increases the entry by zero or one. For each fixed $r$, determine whether $n^{r(r-1)/2}H_r(n,n)/4^{rn}$ converges to a positive finite constant as $n$ tends to infinity, and if it does, determine that constant as a function of $r$.",
+  "why_open": "Robert Dougherty-Bliss and Manuel Kauers proposed the growth law for every fixed defect in a 2023 preprint and on page 12 of their 2024 journal article. They also suggested the constant might always be a power product of 2, 3 and pi. Left to Solve already has separate four- and five-defect submissions. On December 1, 2026, I published a candidate proof and general constant, which would first contradict the rational-power pattern at seven defects. The note and special-case submissions are disclosed in the references. I am requesting independent verification of the all-defect result.",
+  "references": [
+    "https://doi.org/10.37236/12358",
+    "https://arxiv.org/abs/2309.00487",
+    "https://github.com/lefttosolve2/open-math-agents/pull/68588",
+    "https://github.com/lefttosolve2/open-math-agents/pull/160950",
+    "https://github.com/cdev9/oeis-proof-notes/blob/2f8318e4a82d5ec13ee72dfee419f402e3001082/hardinian-arrays/README.md",
+    "https://github.com/lefttosolve2/open-math-agents/issues/174978"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Sequences & Series"
+  ],
+  "authors": [
+    "Robert Dougherty-Bliss",
+    "Manuel Kauers"
+  ],
+  "year": 2023,
+  "proposer": "cdev9"
+}
