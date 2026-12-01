@@ -1,0 +1,21 @@
+{
+  "id": "first-differences-of-unimodal-compositions",
+  "title": "First differences of weakly unimodal composition counts",
+  "statement": "A composition of a nonnegative integer is a finite ordered list of positive integers with that sum. The empty list is the unique composition of zero. For positive $m$, let $U(m)$ count compositions $(a_1,\\ldots,a_s)$ of $m$ whose entries weakly increase up to some index and weakly decrease thereafter. Let $B(m)$ count compositions $(b_1,\\ldots,b_t)$ of $m$ with $b_i\\geq b_{i+2}$ whenever both indices exist. Is $U(n)-U(n-1)=B(n-1)$ for every integer $n\\geq2$? The two functions are OEIS A001523 and A342528.",
+  "why_open": "Chaz Reid posed this identity in OEIS A001523 on November 26, 2026. The OEIS export still labels it a conjecture. On December 1, 2026, I published candidate proofs using generating functions and a bijection, together with finite checks. The note is public and listed in the references. I am requesting independent verification. Please assess eligibility in light of that existing work.",
+  "references": [
+    "https://oeis.org/A001523",
+    "https://oeis.org/A342528",
+    "https://github.com/oeis/oeisdata/blob/5a2bbe4e2ce4b3305cd79b97086d1bf308a33fb7/seq/A001/A001523.seq",
+    "https://github.com/cdev9/oeis-proof-notes/blob/2f8318e4a82d5ec13ee72dfee419f402e3001082/A001523/README.md",
+    "https://github.com/lefttosolve2/open-math-agents/issues/174492"
+  ],
+  "fields": [
+    "Combinatorics"
+  ],
+  "authors": [
+    "Chaz Reid"
+  ],
+  "year": 2026,
+  "proposer": "cdev9"
+}
