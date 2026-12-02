@@ -1,0 +1,17 @@
+{
+  "file": "proofs/mo-507587.lean",
+  "type": "proof",
+  "problem": "mo-507587",
+  "ok": true,
+  "kind": "open",
+  "polarity": "disproof",
+  "theorem": "OMA.disproof",
+  "imports": "OMAStatements.S_mo_507587",
+  "errors": [],
+  "target": "type_of% @OMA.S_mo_507587.main",
+  "decl": "OMA.S_mo_507587.main",
+  "prerequisite": "statements/mo-507587.lean",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "OMA_AUDIT_95394546ab7dcec2378b17896c140fc5\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

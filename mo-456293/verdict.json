@@ -1,0 +1,17 @@
+{
+  "file": "proofs/mo-456293.lean",
+  "type": "proof",
+  "problem": "mo-456293",
+  "ok": true,
+  "kind": "open",
+  "polarity": "disproof",
+  "theorem": "OMA.disproof",
+  "imports": "OMAStatements.S_mo_456293",
+  "errors": [],
+  "target": "type_of% @OMA.S_mo_456293.main",
+  "decl": "OMA.S_mo_456293.main",
+  "prerequisite": "statements/mo-456293.lean",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "OMASubmission_83525.lean:330:104: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMA_AUDIT_2ae7e259897dae7f94ef24f36d9bb7b9\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

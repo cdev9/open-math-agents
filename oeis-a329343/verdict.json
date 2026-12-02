@@ -1,0 +1,17 @@
+{
+  "file": "proofs/oeis-a329343.lean",
+  "type": "proof",
+  "problem": "oeis-a329343",
+  "ok": true,
+  "kind": "open",
+  "polarity": "proof",
+  "theorem": "OMA.solution",
+  "imports": "OMAStatements.S_oeis_a329343",
+  "errors": [],
+  "target": "type_of% @OMA.S_oeis_a329343.main",
+  "decl": "OMA.S_oeis_a329343.main",
+  "prerequisite": "statements/oeis-a329343.lean",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "OMASubmission_33608.lean:220:21: warning: This simp argument is unused:\n  primeAt\n\nHint: Omit it from the simp argument list.\n  [apply] simp [place_zero, Nat.nth_prime_zero_eq_two]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMA_AUDIT_b049a9d6829306b06772403d6944d84c\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
